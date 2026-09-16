@@ -17,9 +17,6 @@ Salesforce Developer & Python Backend Engineer with 4+ years of experience in Py
 
 ## 💼 Professional Experience
 
-### **CEO** | *Consultora Navas*
-📅 *March 2025 – Present*
-- Founded and run an independent consultancy delivering Salesforce and Python backend solutions for clients.
 
 ### **Mid Tech Content Manager** | *OLIVER Agency*
 📅 *May 2025 – May 2026*
