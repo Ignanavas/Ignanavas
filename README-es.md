@@ -1,13 +1,14 @@
 # JOSE IGNACIO VALLEJOS NAVAS
-**Salesforce Developer & Python Backend Engineer**
+**Software Engineer · Automatización con IA / Agentes**
 
 📍 Posadas, Misiones, Argentina (Remoto) | 📧 [ignaciovallejosnavas@gmail.com](mailto:ignaciovallejosnavas@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/ignaciovallejosnavas) | 🐙 [GitHub](https://github.com/Ignanavas)
 
 ## 🎯 Resumen Ejecutivo
-Salesforce Developer y Python Backend Engineer con 4+ años de experiencia en Python y 2.5+ años en Salesforce, entregando soluciones end-to-end en automatización de Sales Cloud, backends con FastAPI y pipelines de datos en Google Cloud Platform. Trayectoria comprobada en automatización de procesos, integración de datos (BigQuery, REST APIs) y liderazgo de equipos multidisciplinarios. Disponible para roles remotos en desarrollo Salesforce, Python backend, o análisis de datos.
+Software Engineer enfocado en automatización con IA y agentes, con 4+ años de experiencia en Python y 2.5+ años en Salesforce. Diseño y opero agentes LLM en producción que trabajan dentro de las herramientas reales de una empresa (Slack, CRM de servicios de campo, Gmail, Calendar), construyo dashboards de KPIs e integraciones por API, y mantengo a las personas en el circuito con aprobaciones en cada escritura sensible. Experiencia previa en automatización de Sales Cloud, backends con FastAPI y pipelines de datos en Google Cloud. Disponible para roles remotos en automatización con IA, Python backend o desarrollo Salesforce.
 
 ## 🛠️ Aptitudes Técnicas
 
+- **IA & Automatización:** agentes LLM (Claude, Hermes Agent), MCP, Claude Code, diseño de prompts y skills, flujos de aprobación con humano en el circuito, automatización de Slack / Gmail / Calendar, Firebase.
 - **Ecosistema Salesforce:** Apex, SOQL, Lightning Web Components (LWC), Flows, Process Builder, Data Loader, Sales Cloud, integración de REST API.
 - **Backend & APIs:** Python (FastAPI, REST APIs), SQL, Postman, Docker.
 - **Cloud & Analítica de Datos:** Google Cloud Platform (Cloud Functions, BigQuery), Looker, SPSS.
@@ -17,9 +18,13 @@ Salesforce Developer y Python Backend Engineer con 4+ años de experiencia en Py
 
 ## 💼 Experiencia Profesional
 
-### **CEO** | *Consultora Navas*
-📅 *marzo de 2025 – Presente*
-- Fundé y dirijo una consultora independiente que entrega soluciones de Salesforce y Python backend para clientes.
+### **AI Automation Engineer (Contrato)** | *Devin's PowerWash* (EE.UU., Remoto)
+📅 *mayo de 2026 – Presente*
+- Diseño y puesta en producción de agentes de IA para una empresa de servicios de campo de EE.UU., integrados con Slack, Workiz (CRM), Gmail y Google Calendar: brief diario para el dueño, organizador de tareas, triage de mails con borradores para aprobar y resúmenes de reuniones para el equipo de ventas.
+- Dashboards de KPIs en vivo (tableros de TV de Ventas, Operaciones y Cuentas por Cobrar) sobre datos de Workiz, con definiciones de KPI escritas y chequeos a mano contra el sistema fuente.
+- Migración de alertas operativas y notificaciones de trabajos de Apps Script a los agentes; chequeo nocturno de trabajos y seguimiento automático del mantenimiento de la flota.
+- Integraciones con Workiz, GoHighLevel, una API de control horario, Google Workspace y BigQuery; migración de datos históricos desde exports de HouseCall Pro y FieldEdge.
+- Despliegue escalonado de los agentes al equipo, con un modelo de solo lectura primero y aprobación humana en cada escritura a los sistemas de la empresa.
 
 ### **Mid Tech Content Manager** | *OLIVER Agency*
 📅 *mayo de 2025 – mayo de 2026*

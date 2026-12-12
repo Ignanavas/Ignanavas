@@ -1,13 +1,14 @@
 # JOSE IGNACIO VALLEJOS NAVAS
-**Software Engineer**
+**Software Engineer · AI Automation / Agents**
 
 📍 Posadas, Misiones, Argentina (Remote) | 📧 [ignaciovallejosnavas@gmail.com](mailto:ignaciovallejosnavas@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/ignaciovallejosnavas) | 🐙 [GitHub](https://github.com/Ignanavas)
 
 ## 🎯 Executive Summary
-Salesforce Developer & Python Backend Engineer with 4+ years of experience in Python and 2.5+ years in Salesforce, delivering end-to-end solutions in Sales Cloud automation, FastAPI backends, and Google Cloud Platform data pipelines. Proven track record in process automation, data integration (BigQuery, REST APIs), and leading cross-functional teams. Available for remote roles in Salesforce development, Python backend, or data analysis.
+Software Engineer focused on AI automation and agents, with 4+ years of experience in Python and 2.5+ years in Salesforce. I design and run LLM agents in production that work inside a company's real tools (Slack, field-service CRM, Gmail, Calendar), build KPI dashboards and API integrations, and keep humans in the loop with approvals on every sensitive write. Background in Sales Cloud automation, FastAPI backends and Google Cloud data pipelines. Available for remote roles in AI automation, Python backend or Salesforce development.
 
 ## 🛠️ Technical Skills
 
+- **AI & Automation:** LLM agents (Claude, Hermes Agent), MCP, Claude Code, prompt and skill design, human-in-the-loop approval flows, Slack / Gmail / Calendar automation, Firebase.
 - **Salesforce Ecosystem:** Apex, SOQL, Lightning Web Components (LWC), Flows, Process Builder, Data Loader, Sales Cloud, REST API Integration.
 - **Backend & APIs:** Python (FastAPI, REST APIs), SQL, Postman, Docker.
 - **Cloud & Data Analytics:** Google Cloud Platform (Cloud Functions, BigQuery), Looker, SPSS.
@@ -17,6 +18,13 @@ Salesforce Developer & Python Backend Engineer with 4+ years of experience in Py
 
 ## 💼 Professional Experience
 
+### **AI Automation Engineer (Contract)** | *Devin's PowerWash* (US, Remote)
+📅 *May 2026 – Present*
+- Designed and deployed AI agents in production for a US field-service company, integrated with Slack, Workiz (CRM), Gmail and Google Calendar: daily owner briefs, task organizer, email triage with drafts for approval, and meeting summaries for the sales team.
+- Built live KPI dashboards (Sales, Operations and Accounts Receivable TV boards) on Workiz data, with written KPI definitions and hand-checks against the source system.
+- Moved operational alerts and job notifications from Apps Script to the agents; automated nightly job checks and fleet maintenance check-ins.
+- Integrated Workiz, GoHighLevel, a time-clock API, Google Workspace and BigQuery; migrated historical data from HouseCall Pro and FieldEdge exports.
+- Led a staged rollout of the agents to the team with a read-only-first, human-approval model for every write to company systems.
 
 ### **Mid Tech Content Manager** | *OLIVER Agency*
 📅 *May 2025 – May 2026*
@@ -35,7 +43,7 @@ Salesforce Developer & Python Backend Engineer with 4+ years of experience in Py
 📅 *October 2024 – November 2024*
 - Provided accurate English–Spanish interpretation in high-stakes contexts, including financial, insurance, and 911 emergency calls.
 
-### **Software Engineer** | *Adsmovil* (Remote)
+### **Software Engineer · AI Automation / Agents** | *Adsmovil* (Remote)
 📅 *January 2023 – October 2024*
 - Developed end-to-end Salesforce solutions for major enterprise clients including **Rappi**, **Glovo**, and **Farmatodo**, leading projects from requirements gathering to production deployment.
 - **Process Automation (15+ Business Processes):** Migrated critical automations from Process Builder to Salesforce Flows, improving execution efficiency by 30%. Implemented data validation rules and automated email alerts, reducing manual data entry errors by 40%.
